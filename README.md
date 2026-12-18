@@ -93,5 +93,9 @@ RFC 3161 timestamp) from their components and checks the result is identical. Bu
 built here verify with [`k2gl/sigstore-verify`](https://github.com/k2gl/sigstore-verify)
 and with `cosign`.
 
+## Further reading
+
+- [Choosing the contents of a Sigstore bundle](docs/choosing-bundle-content.md)
+
 ## Pull requests are always welcome
 [Collaborate with pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
